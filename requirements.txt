@@ -1,0 +1,2 @@
+# Required only for rtsp_viewer.py (virtual_cameras.py uses Python stdlib + ffmpeg/mediamtx)
+opencv-python>=4.8.0
