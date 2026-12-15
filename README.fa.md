@@ -120,6 +120,7 @@ RTSP_HOST=127.0.0.1 RTSP_PORT=8554 python3 rtsp_viewer.py
 | **DeepStream Face Pipeline** | هسته پردازش لبه C++17 / DeepStream / CUDA / TensorRT / FAISS / Gateway | [daily-daweed/jetson-deepstream-face-pipeline](https://github.com/daily-daweed/jetson-deepstream-face-pipeline) |
 | **RL Golden-Shot Selector** | آموزش عامل Masked-PPO و اکسپورت هدر C++17 | [daily-daweed/deepstream-rl-frame-selector](https://github.com/daily-daweed/deepstream-rl-frame-selector) |
 | **Jetson Face LCC Server** | وب‌داشبورد مرکزی FastAPI، WebSockets، سرور TCP و خوشه‌بندی FAISS | [daily-daweed/jetson-face-lcc-server](https://github.com/daily-daweed/jetson-face-lcc-server) |
+| **پکیج جامع داکر (All-in-One Suite)** | اجرای یکجای کل ۴ ماژول با Docker Compose + ساب‌ماژول‌ها | [daily-daweed/jetson-face-surveillance-suite](https://github.com/daily-daweed/jetson-face-surveillance-suite) |
 
 ---
 

@@ -124,6 +124,7 @@ This repository provides the RTSP stream simulation layer for the complete edge 
 | **DeepStream Face Pipeline** | Edge C++17 / DeepStream / CUDA / TensorRT / FAISS / Gateway | [daily-daweed/jetson-deepstream-face-pipeline](https://github.com/daily-daweed/jetson-deepstream-face-pipeline) |
 | **RL Golden-Shot Selector** | Masked-PPO optimal-stopping & 2-shot fusion (`~3 µs/face` C++17 export) | [daily-daweed/deepstream-rl-frame-selector](https://github.com/daily-daweed/deepstream-rl-frame-selector) |
 | **Jetson Face LCC Server** | FastAPI central dashboard, WebSockets, TCP ingest & FAISS clustering | [daily-daweed/jetson-face-lcc-server](https://github.com/daily-daweed/jetson-face-lcc-server) |
+| **All-in-One Docker Suite** | Unified Docker Compose + Git Submodules stack with live demo GIF | [daily-daweed/jetson-face-surveillance-suite](https://github.com/daily-daweed/jetson-face-surveillance-suite) |
 
 ---
 
